@@ -1,0 +1,11 @@
+<div class="bg-white rounded-lg shadow p-6">
+    <h2 class="text-2xl font-bold mb-4 text-gray-800">Daftar Roles</h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-4">
+        <% roles.forEach(role => { %>
+            <div class="border p-4 rounded-lg shadow-sm bg-gray-50">
+                <div class="font-bold text-lg text-blue-600"><%= role.name %></div>
+                <div class="text-sm text-gray-500 mt-1">ID Role: <%= role.id %></div>
+            </div>
+        <% }) %>
+    </div>
+</div>
